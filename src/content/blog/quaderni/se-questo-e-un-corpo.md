@@ -5,7 +5,7 @@ author: Emiliano Ventura
 editor: Valentina Mancinelli
 date: 2026-01-29
 image: https://upload.wikimedia.org/wikipedia/commons/7/7f/Descartes_body_physics_1.jpg
-image_copertina: https://scontent-fco2-1.xx.fbcdn.net/v/t39.30808-6/622373923_894865226574137_6394432242724315827_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=106&ccb=1-7&_nc_sid=127cfc&_nc_ohc=JSJJG3CP4-QQ7kNvwHQB0uu&_nc_oc=AdmUHfNMoauL0hwyostJZzy7_WdmgnOAck4-9oqsXURLAn9EeBdeZQCFZJX1cbyijj0&_nc_zt=23&_nc_ht=scontent-fco2-1.xx&_nc_gid=e1wU59FFAWGqAgFUrzvysA&oh=00_AfrZ2w1mHrUms9eu0OeIolVwiT95-rCsqCtoVd80DK2HGQ&oe=69817102
+image_copertina: img src={`${base}images/covers/prae-cover.jpg`}
 excerpt: Un repertorio che non delude chi vi si accosta come a un mosaico di spunti e attraversamenti, più che come a un saggio sistematico.
 citation: "L'uomo è animale spirituale, è spirito e corpo o, meglio, spirito in un corpo: non vi è esclusione tra i due ordini bensì inclusione finalizzata."
 page: quaderni
